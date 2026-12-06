@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>SYSTEM</title>
+  <style>
+    body {
+      background-color: #000000;
+      color: #00ff00;
+      font-family: monospace;
+      font-size: 18px;
+      margin: 20px;
+    }
+  </style>
+</head>
+<body>
+  C:\SYSTEM> null
+</body>
+</html>
